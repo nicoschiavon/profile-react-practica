@@ -1,4 +1,4 @@
-import img from "../assets/hero2.png"
+import img from "../assets/hero3.jpg"
 import './hero.css'
 
 export default function Hero() {
