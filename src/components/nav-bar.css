@@ -1,0 +1,29 @@
+nav {
+    background-color: #242424;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    color: rgba(255, 255, 255, 0.87);
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.25s;
+}
+
+nav li:hover {
+    color: #646cff;
+}
